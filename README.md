@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Gandhi Kalasi
 
-### AI Engineer in Progress | SLM Development | LLMs & AI Agents
+### AI Engineer in Progress | Full-Stack Development | LLMs & AI Agents
 
 I'm a BCA student and AI developer passionate about building intelligent systems, experimenting with language models, and turning ideas into practical AI-powered products.
 
