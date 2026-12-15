@@ -1,112 +1,34 @@
-# 👋 Hi, I'm Gandhi Kalasi
+<p>
+  <a href="https://T.me/bug_gandhi">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=gandhikalasi&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F117009786%3Fu%3Dfeb0d628ad19d0449cbb156754436239819531c7%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=gandhikalasi&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F117009786%3Fu%3Dfeb0d628ad19d0449cbb156754436239819531c7%26v%3D4&amp;mode=light" alt="gandhikalasi — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
-### AI Engineer in Progress | Full-Stack Development | LLMs & AI Agents
+<p>
+  <a href="https://T.me/bug_gandhi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=gandhikalasi&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=gandhikalasi&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=light" alt="T.me/bug_gandhi" height="32"></picture></a>
+  <a href="https://github.com/gandhikalasi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=gandhikalasi&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=gandhikalasi&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=light" alt="@gandhikalasi" height="32"></picture></a>
+  <a href="https://github.com/GANDHIKALASI/society-sync"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=gandhikalasi&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=society-sync&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=gandhikalasi&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=society-sync&amp;mode=light" alt="society-sync" height="32"></picture></a>
+  <a href="https://github.com/gandhikalasi?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=gandhikalasi&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=gandhikalasi&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-I'm a BCA student and AI developer passionate about building intelligent systems, experimenting with language models, and turning ideas into practical AI-powered products.
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=gandhikalasi&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=gandhikalasi&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-My current focus is **Small Language Models (SLMs), LLM engineering, AI agents, RAG pipelines, and AI automation**. I enjoy exploring how models work, developing AI-driven applications, and building software that solves real-world problems.
+<p>
+  <a href="https://github.com/GANDHIKALASI/society-sync"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=gandhikalasi&amp;skin=blueprint-cad&amp;i=0&amp;r=society-sync&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=gandhikalasi&amp;skin=blueprint-cad&amp;i=0&amp;r=society-sync&amp;mode=light" alt="society-sync" width="49%"></picture></a>&nbsp;<a href="https://github.com/GANDHIKALASI/Orqanta-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=gandhikalasi&amp;skin=blueprint-cad&amp;i=1&amp;r=Orqanta-AI&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=gandhikalasi&amp;skin=blueprint-cad&amp;i=1&amp;r=Orqanta-AI&amp;mode=light" alt="Orqanta-AI" width="49%"></picture></a>
+</p>
 
-🚀 **My flagship AI project: [Orqanta-AI](https://github.com/GANDHIKALASI/Orqanta-AI)** — my own SLM project focused on language-model development and experimentation.
+<p>
+  <a href="https://github.com/GANDHIKALASI/Orqanta-Voice"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=gandhikalasi&amp;skin=blueprint-cad&amp;i=2&amp;r=Orqanta-Voice&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=gandhikalasi&amp;skin=blueprint-cad&amp;i=2&amp;r=Orqanta-Voice&amp;mode=light" alt="Orqanta-Voice" width="49%"></picture></a>&nbsp;<a href="https://github.com/GANDHIKALASI/CampusPilotAI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=gandhikalasi&amp;skin=blueprint-cad&amp;i=3&amp;r=CampusPilotAI&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=gandhikalasi&amp;skin=blueprint-cad&amp;i=3&amp;r=CampusPilotAI&amp;mode=light" alt="CampusPilotAI" width="49%"></picture></a>
+</p>
 
-## 🧠 What I'm Building
-- 🧠 **[Orqanta-AI](https://github.com/GANDHIKALASI/Orqanta-AI)** — My own Small Language Model (SLM) project.
-- 🤖 **[ODISHAMART](https://github.com/GANDHIKALASI/ODISHAMART)** — An e-commerce project exploring modern application development and automation.
-- 🏢 **[SocietySync](https://society-sync-three.vercel.app/)** — A role-based residential society management platform.
-- 🛡️ **[CYBERGUARD](https://cyberguard.bhuktatech.in/)** — An AI-powered threat detection platform featuring explainable risk assessment, developed for a college hackathon.
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=gandhikalasi&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=gandhikalasi&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
-## 🔬 Current Learning & Research
+<p>
+  <a href="https://github.com/gandhikalasi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=gandhikalasi&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=gandhikalasi&amp;skin=blueprint-cad&amp;mode=light" alt="gandhikalasi's contribution space shooter" width="100%"></picture></a>
+</p>
 
-- Small Language Models (SLMs) and model development
-- LLM architecture, inference, and optimization
-- Retrieval-Augmented Generation (RAG)
-- AI agents, tool calling, and workflow orchestration
-- Prompt engineering and model evaluation
-- Python, REST APIs, and AI application development
-- Edge AI and efficient model deployment
-- Cloud infrastructure, backend hosting & deployment on AWS
-- Full-stack development and cloud deployment
-
-## 🛠️ Tech Stack
-
-**Languages & Development**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-
-**AI & Machine Learning**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![AMD ROCm](https://img.shields.io/badge/AMD_ROCm-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI_Agents-6C5CE7?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLM_Engineering-2D3748?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge)
-
-**Backend, Data & Deployment**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-## 🚀 Featured Projects
-
-### 🎓 CampusPilot AI — Syllabus-Grounded Academic Copilot
-An end-to-end full-stack AI academic study companion that eliminates hallucinations in university education through verified vector-grounded RAG, authentic page-level citations, and structured engineering curricula. Features a FastAPI backend deployed on **AWS** and a responsive Next.js frontend hosted on **Vercel**.
-
-🔗 **Repository:** [GANDHIKALASI/CampusPilotAI](https://github.com/GANDHIKALASI/CampusPilotAI)  
-🌐 **Live Demo:** [campuspilotai.vercel.app](https://campuspilotai.vercel.app/)
-
-### 🧠 Orqanta-AI — Small Language Model
-My own SLM project, focused on exploring language-model development and building a foundation in practical AI engineering.
-
-🔗 **Repository:** [GANDHIKALASI/Orqanta-AI](https://github.com/GANDHIKALASI/Orqanta-AI)
-
-### 🏢 SocietySync — Residential Society Management
-A role-based platform designed to support residential community management and improve coordination between residents and administrators.
-
-🌐 **Live Demo:** [society-sync-three.vercel.app](https://society-sync-three.vercel.app/)
-
-### 🤖 ODISHAMART — E-commerce Application
-A software project focused on building an e-commerce experience with modern web technologies.
-
-🔗 **Repository:** [GANDHIKALASI/ODISHAMART](https://github.com/GANDHIKALASI/ODISHAMART)
-
-### 🛡️ CYBERGUARD — Explainable AI Threat Detection
-An AI-powered platform built for a college hackathon, focused on threat analysis, phishing detection, and explainable risk assessment.
-
-🌐 **Live Demo:** [cyberguard.bhuktatech.in](https://cyberguard.bhuktatech.in/)
-
-## 📊 GitHub Statistics
-
-![](https://github-readme-stats.shion.dev/api?username=GANDHIKALASI&theme=tokyonight&hide_border=true&show_icons=true)
-
-![](https://streak-stats.demolab.com/?user=GANDHIKALASI&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=GANDHIKALASI&theme=tokyonight&hide_border=true&layout=compact)
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/gandhi-kalasi)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/GANDHIKALASI)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/bug_gandhi)
-[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x)](https://x.com/GANDHI_8328)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gandhikalasi115@gmail.com)
-
----
-
-### ⚡ My Philosophy
-
-**Learn → Experiment → Build → Evaluate → Improve → Ship**
-
-I believe the best way to understand AI is to build with it, experiment with it, and keep learning how it works under the hood.
-
-*Building today. Learning every day. Engineering intelligent systems for tomorrow.*
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=gandhikalasi">GitSkins</a></sub>
