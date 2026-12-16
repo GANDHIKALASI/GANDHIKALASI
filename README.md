@@ -11,7 +11,7 @@ My current focus is **Small Language Models (SLMs), LLM engineering, Voice AI (s
 ## 🧠 What I'm Building
 
 - 🧠 **[Orqanta-AI](https://github.com/GANDHIKALASI/Orqanta-AI)** — Ultra-lightweight 121M offline edge AI foundation model with native C++ sub-50ms CPU inference.
-- 🎙️ **[Orqanta-Voice](https://github.com/GANDHIKALASI/Orqanta-Voice)** — Streaming multilingual TTS engine for 11 Indic languages & English (~14ms TTFA, 24 kHz audio).
+- 🎙️ **[Orqanta-Voice](https://github.com/GANDHIKALASI/Orqanta-Voice)** — Multilingual Indic TTS inference stack & voice-cloning deployment supporting 11 Indic languages & English (24 kHz streaming audio).
 - 🏗️ **[Orqanta](https://github.com/GANDHIKALASI/Orqanta)** — AI-native, multi-tenant maintenance workspace for property managers. ([Live](https://orqanta.vercel.app))
 - 🎓 **[CampusPilot AI](https://github.com/GANDHIKALASI/CampusPilotAI)** — Syllabus-grounded academic copilot with verified `pgvector` RAG and page-level citations. ([Live](https://campuspilotai.vercel.app/))
 - 🏢 **[SocietySync](https://github.com/GANDHIKALASI/society-sync)** — Role-based residential society management platform with digital gate passes and billing. ([Live](https://society-sync-three.vercel.app/))
@@ -64,8 +64,8 @@ An ultra-fast, 100% offline 121M-parameter foundation model powered by a native 
 
 🔗 **Repository:** [GANDHIKALASI/Orqanta-AI](https://github.com/GANDHIKALASI/Orqanta-AI)
 
-### 🎙️ Orqanta-Voice — Multilingual Streaming TTS Engine
-A production-grade streaming Text-to-Speech engine built for 11 Indic languages and Indian English. Achieves ~14ms Time-to-First-Audio (TTFA) with 24 kHz Hi-Fi output, combining Qwen3, Mimi neural audio codec, and ECAPA-TDNN for zero-shot voice cloning.
+### 🎙️ Orqanta-Voice — Multilingual Indic TTS Inference Stack
+A streaming Text-to-Speech inference deployment and Colab/API toolkit supporting 11 Indic languages and Indian English. Built on a Qwen3-1.7B + DepthV2 backbone with the Kyutai Mimi 24 kHz neural audio codec and ECAPA-TDNN speaker embeddings for zero-shot voice cloning, WebSocket streaming, and OpenAI-compatible endpoints.
 
 🔗 **Repository:** [GANDHIKALASI/Orqanta-Voice](https://github.com/GANDHIKALASI/Orqanta-Voice)
 
