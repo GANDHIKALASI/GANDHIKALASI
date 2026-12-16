@@ -1,32 +1,31 @@
 # 👋 Hi, I'm Gandhi Kalasi
 
-### AI Engineer in Progress | SLM Development | LLMs & AI Agents
+### AI Engineer in Progress | SLM & LLM Engineering | AI Agents | Voice AI
 
-I'm a BCA student and AI developer passionate about building intelligent systems, experimenting with language models, and turning ideas into practical AI-powered products.
+I'm a BCA student and AI product builder from Odisha, India, passionate about engineering intelligent systems from the ground up — from custom Small Language Models (SLMs) and real-time Voice AI to full-stack production platforms.
 
-My current focus is **Small Language Models (SLMs), LLM engineering, AI agents, RAG pipelines, and AI automation**. I enjoy exploring how models work, developing AI-driven applications, and building software that solves real-world problems.
+My current focus is **Small Language Models (SLMs), LLM engineering, Voice AI (streaming TTS), AI agents, RAG pipelines, and scalable full-stack systems**. I enjoy going deep under the hood — whether that means packing a 121M model into a sub-50ms CPU binary or shipping multi-tenant SaaS applications.
 
-🚀 **My flagship AI project: [Orqanta-AI](https://github.com/GANDHIKALASI/Orqanta-AI)** — my own SLM project focused on language-model development and experimentation.
+🚀 **My flagship AI project: [Orqanta-AI](https://github.com/GANDHIKALASI/Orqanta-AI)** — an ultra-lightweight 121M-parameter offline edge foundation model for automotive intelligence.
 
 ## 🧠 What I'm Building
 
-- 🎓 **[CampusPilot AI](https://github.com/GANDHIKALASI/CampusPilotAI)** — Intelligent, syllabus-grounded academic copilot with verified RAG and page-level citations. ([Live](https://campuspilotai.vercel.app/))
-- 🧠 **[Orqanta-AI](https://github.com/GANDHIKALASI/Orqanta-AI)** — My own Small Language Model (SLM) project.
-- 🤖 **[ODISHAMART](https://github.com/GANDHIKALASI/ODISHAMART)** — An e-commerce project exploring modern application development and automation.
-- 🏢 **[SocietySync](https://society-sync-three.vercel.app/)** — A role-based residential society management platform.
-- 🛡️ **[CYBERGUARD](https://cyberguard.bhuktatech.in/)** — An AI-powered threat detection platform featuring explainable risk assessment, developed for a college hackathon.
+- 🧠 **[Orqanta-AI](https://github.com/GANDHIKALASI/Orqanta-AI)** — Ultra-lightweight 121M offline edge AI foundation model with native C++ sub-50ms CPU inference.
+- 🎙️ **[Orqanta-Voice](https://github.com/GANDHIKALASI/Orqanta-Voice)** — Streaming multilingual TTS engine for 11 Indic languages & English (~14ms TTFA, 24 kHz audio).
+- 🏗️ **[Orqanta](https://github.com/GANDHIKALASI/Orqanta)** — AI-native, multi-tenant maintenance workspace for property managers. ([Live](https://orqanta.vercel.app))
+- 🎓 **[CampusPilot AI](https://github.com/GANDHIKALASI/CampusPilotAI)** — Syllabus-grounded academic copilot with verified `pgvector` RAG and page-level citations. ([Live](https://campuspilotai.vercel.app/))
+- 🏢 **[SocietySync](https://github.com/GANDHIKALASI/society-sync)** — Role-based residential society management platform with digital gate passes and billing. ([Live](https://society-sync-three.vercel.app/))
+- 🤖 **[RelayDesk](https://github.com/GANDHIKALASI/RelayDesk)** — Local-first AI teammate platform with human-in-the-loop approvals and durable execution.
 
 ## 🔬 Current Learning & Research
 
-- Small Language Models (SLMs) and model development
-- LLM architecture, inference, and optimization
-- Retrieval-Augmented Generation (RAG)
-- AI agents, tool calling, and workflow orchestration
-- Prompt engineering and model evaluation
-- Python, REST APIs, and AI application development
-- Edge AI and efficient model deployment
-- Cloud infrastructure, backend hosting & deployment on AWS
-- Full-stack development and cloud deployment
+- Small Language Models (SLMs), custom architectures & quantization
+- Edge AI & native C++ inference optimization (CPU-only, low-RAM)
+- Voice AI, neural audio codecs & low-latency streaming TTS
+- Retrieval-Augmented Generation (RAG) & vector search (`pgvector`)
+- AI agents, tool calling, durable execution & human-in-the-loop workflows
+- Python, FastAPI, TypeScript, Next.js & REST/SSE APIs
+- Cloud infrastructure, backend hosting & deployment on AWS and Vercel
 
 ## 🛠️ Tech Stack
 
@@ -84,31 +83,38 @@ My current focus is **Small Language Models (SLMs), LLM engineering, AI agents, 
 
 ## 🚀 Featured Projects
 
+### 🧠 Orqanta-AI — 121M Offline Edge Foundation Model
+An ultra-fast, 100% offline 121M-parameter foundation model powered by a native C++ inference engine, purpose-built for automotive intelligence (EV & ICE). Packed into a 33.7 MB `.cact` binary, it runs on pure CPU with ~78.9 MB peak RAM, sub-50ms latency, and grammar-constrained JSON tool calling.
+
+🔗 **Repository:** [GANDHIKALASI/Orqanta-AI](https://github.com/GANDHIKALASI/Orqanta-AI)
+
+### 🎙️ Orqanta-Voice — Multilingual Streaming TTS Engine
+A production-grade streaming Text-to-Speech engine built for 11 Indic languages and Indian English. Achieves ~14ms Time-to-First-Audio (TTFA) with 24 kHz Hi-Fi output, combining Qwen3, Mimi neural audio codec, and ECAPA-TDNN for zero-shot voice cloning.
+
+🔗 **Repository:** [GANDHIKALASI/Orqanta-Voice](https://github.com/GANDHIKALASI/Orqanta-Voice)
+
+### 🏗️ Orqanta — AI-Native Property Maintenance Workspace
+A multi-tenant SaaS workspace for property managers (50–500 units) that replaces fragmented chats and spreadsheets with automated AI triage, vendor matching, strict organization-level RLS isolation, and an embeddable public submission SDK.
+
+🔗 **Repository:** [GANDHIKALASI/Orqanta](https://github.com/GANDHIKALASI/Orqanta)  
+🌐 **Live Demo:** [orqanta.vercel.app](https://orqanta.vercel.app)
+
 ### 🎓 CampusPilot AI — Syllabus-Grounded Academic Copilot
-An end-to-end full-stack AI academic study companion that eliminates hallucinations in university education through verified vector-grounded RAG, authentic page-level citations, and structured engineering curricula. Features a FastAPI backend deployed on **AWS** and a responsive Next.js frontend hosted on **Vercel**.
+An end-to-end full-stack AI academic study companion that eliminates hallucinations in university education through verified `pgvector` RAG, clickable page-level citations, and structured engineering curricula. Features a FastAPI backend deployed on **AWS** and a Next.js frontend hosted on **Vercel**.
 
 🔗 **Repository:** [GANDHIKALASI/CampusPilotAI](https://github.com/GANDHIKALASI/CampusPilotAI)  
 🌐 **Live Demo:** [campuspilotai.vercel.app](https://campuspilotai.vercel.app/)
 
-### 🧠 Orqanta-AI — Small Language Model
-My own SLM project, focused on exploring language-model development and building a foundation in practical AI engineering.
+### 🏢 SocietySync — Residential Society Management Platform
+An enterprise-grade residential society management platform featuring dedicated role-based workspaces for Super Admins, Residents, and Staff — complete with digital gate passes, maintenance billing, attendance tracking, and real-time community coordination.
 
-🔗 **Repository:** [GANDHIKALASI/Orqanta-AI](https://github.com/GANDHIKALASI/Orqanta-AI)
-
-### 🏢 SocietySync — Residential Society Management
-A role-based platform designed to support residential community management and improve coordination between residents and administrators.
-
+🔗 **Repository:** [GANDHIKALASI/society-sync](https://github.com/GANDHIKALASI/society-sync)  
 🌐 **Live Demo:** [society-sync-three.vercel.app](https://society-sync-three.vercel.app/)
 
-### 🤖 ODISHAMART — E-commerce Application
-A software project focused on building an e-commerce experience with modern web technologies.
+### 🤖 RelayDesk — Local-First AI Teammate Platform
+An Apache-2.0, local-first AI teammate platform built with Next.js, FastAPI, and PostgreSQL. Features observable SSE run streaming, durable Postgres-backed job recovery, workspace isolation, and human-in-the-loop approvals with exact payload diffs.
 
-🔗 **Repository:** [GANDHIKALASI/ODISHAMART](https://github.com/GANDHIKALASI/ODISHAMART)
-
-### 🛡️ CYBERGUARD — Explainable AI Threat Detection
-An AI-powered platform built for a college hackathon, focused on threat analysis, phishing detection, and explainable risk assessment.
-
-🌐 **Live Demo:** [cyberguard.bhuktatech.in](https://cyberguard.bhuktatech.in/)
+🔗 **Repository:** [GANDHIKALASI/RelayDesk](https://github.com/GANDHIKALASI/RelayDesk)
 
 ## 📊 GitHub Statistics
 
