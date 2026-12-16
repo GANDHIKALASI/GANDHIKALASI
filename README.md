@@ -15,7 +15,6 @@ My current focus is **Small Language Models (SLMs), LLM engineering, Voice AI (s
 - 🏗️ **[Orqanta](https://github.com/GANDHIKALASI/Orqanta)** — AI-native, multi-tenant maintenance workspace for property managers. ([Live](https://orqanta.vercel.app))
 - 🎓 **[CampusPilot AI](https://github.com/GANDHIKALASI/CampusPilotAI)** — Syllabus-grounded academic copilot with verified `pgvector` RAG and page-level citations. ([Live](https://campuspilotai.vercel.app/))
 - 🏢 **[SocietySync](https://github.com/GANDHIKALASI/society-sync)** — Role-based residential society management platform with digital gate passes and billing. ([Live](https://society-sync-three.vercel.app/))
-- 🤖 **[RelayDesk](https://github.com/GANDHIKALASI/RelayDesk)** — Local-first AI teammate platform with human-in-the-loop approvals and durable execution.
 
 ## 🔬 Current Learning & Research
 
@@ -58,29 +57,6 @@ My current focus is **Small Language Models (SLMs), LLM engineering, Voice AI (s
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-## 🏆 Certifications
-
-<a href="https://www.credly.com/badges/fbfc7cbc-18c7-492e-8df3-58ceb2e98a4d" target="_blank">
-  <img src="assets/amd-rocm-certified-associate.png" height="110" alt="AMD ROCm Certified Associate" />
-</a>
-&nbsp;&nbsp;
-<a href="https://www.credly.com/badges/a371bfd7-fd3c-4768-8279-3821e429ce5c/public_url" target="_blank">
-  <img src="assets/ibm-generative-ai-essentials.png" height="110" alt="IBM Generative AI Essentials" />
-</a>
-&nbsp;&nbsp;
-<a href="https://www.credly.com/badges/9a8dea66-ed21-43b2-af38-2e78fe1a05a2/public_url" target="_blank">
-  <img src="assets/ibm-make-agentic-ai-work-for-you.png" height="110" alt="IBM Make Agentic AI Work for You" />
-</a>
-&nbsp;&nbsp;
-<a href="https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=48B752A39B4D1179DB27AB3C12624D26D255E010B0234799AFC3A4F849D56921" target="_blank">
-  <img src="assets/oracle-cloud-infrastructure-ai.png" height="110" alt="Oracle Cloud Infrastructure AI Foundations Associate" />
-</a>
-
-- **[AMD ROCm™ Certified Associate](https://www.credly.com/badges/fbfc7cbc-18c7-492e-8df3-58ceb2e98a4d)** — AMD
-- **[Generative AI Essentials: LLMs with Data](https://www.credly.com/badges/a371bfd7-fd3c-4768-8279-3821e429ce5c/public_url)** — IBM
-- **[Make Agentic AI](https://www.credly.com/badges/9a8dea66-ed21-43b2-af38-2e78fe1a05a2/public_url)** — IBM
-- **[OCI AI Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=48B752A39B4D1179DB27AB3C12624D26D255E010B0234799AFC3A4F849D56921)** — Oracle
-
 ## 🚀 Featured Projects
 
 ### 🧠 Orqanta-AI — 121M Offline Edge Foundation Model
@@ -110,11 +86,6 @@ An enterprise-grade residential society management platform featuring dedicated 
 
 🔗 **Repository:** [GANDHIKALASI/society-sync](https://github.com/GANDHIKALASI/society-sync)  
 🌐 **Live Demo:** [society-sync-three.vercel.app](https://society-sync-three.vercel.app/)
-
-### 🤖 RelayDesk — Local-First AI Teammate Platform
-An Apache-2.0, local-first AI teammate platform built with Next.js, FastAPI, and PostgreSQL. Features observable SSE run streaming, durable Postgres-backed job recovery, workspace isolation, and human-in-the-loop approvals with exact payload diffs.
-
-🔗 **Repository:** [GANDHIKALASI/RelayDesk](https://github.com/GANDHIKALASI/RelayDesk)
 
 ## 📊 GitHub Statistics
 
